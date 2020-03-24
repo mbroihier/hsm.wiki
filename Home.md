@@ -1,6 +1,6 @@
 # Why would you want a hotspot/access point monitor
 
-So why would you want one of these?  I started with one reason, but after using it and using it in a none mobile environment I've found other benefits.
+So why would you want one of these?  I started with one reason, but after using it and using it in a non mobile environment I've found other benefits.
 
 My reason for developing this tool was so that I could identify large data consumers while using mobile data on Google's Fi network.  While on vacation, I had an day when my mobile data usage spiked and literally doubled the amount of data that I had consumed over the previous 14 days.  I suspected that one of my devices did some sort of unknown upgrade, but I didn't know which device it was nor did Google have any tools to help me isolate the culprit.  So, I decided to build a tool myself.
 
